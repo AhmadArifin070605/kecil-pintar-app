@@ -1,0 +1,6 @@
+{
+  "name": "Kecil Pintar",
+  "description": "Aplikasi edukasi asah otak interaktif untuk pelajar SD dan SMP dengan kuis Matematika, IPA, PPKn, Bahasa Inggris, dan fitur Scan & Latih bertenaga AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
